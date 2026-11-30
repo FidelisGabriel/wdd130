@@ -6,7 +6,6 @@
     --white: #ffffff;
     --text: #222222;
     --muted-text: #111111;
-    --page-bg: #ffffff;
     --border: #cccccc;
     --border-dark: #777777;
     --overlay: #1b3765d9;
@@ -29,7 +28,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 15px;
-    background: var(--page-bg);
+    background: var(--white);
     color: var(--text);
     font: 16px/1.5 Arial, Helvetica, sans-serif;
 }
