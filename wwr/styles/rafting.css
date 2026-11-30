@@ -1,4 +1,4 @@
-/* RAPID RIVER RAFTING - CONSOLIDATED STYLESHEET */
+/* RIVER RAFTING */
 
 :root {
     --primary: #1b3765;
@@ -14,7 +14,6 @@
     --surface-blue: #f2f5fa;
     --surface-row: #f0f3f8;
     --surface-hover: #dce5f2;
-    --contact-lavender: #d9c7fa;
     --button-bg: #eeeeee;
 }
 
@@ -66,6 +65,70 @@ header nav a:hover {
     background: var(--primary);
     color: var(--white);
 }
+
+
+/* Accessibility and page-specific layout refinements */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 12px;
+    z-index: 1000;
+    padding: 10px 14px;
+    background: var(--white);
+    color: var(--primary-dark);
+    border: 2px solid var(--primary-dark);
+}
+.skip-link:focus { top: 12px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+.history-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    align-items: center;
+    gap: 22px;
+    padding: 0 15px;
+}
+.history-content img {
+    display: block;
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+}
+.history-content p { padding: 0; }
+
+
+/* Accessibility and page-specific layout refinements */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 12px;
+    z-index: 1000;
+    padding: 10px 14px;
+    background: var(--white);
+    color: var(--primary-dark);
+    border: 2px solid var(--primary-dark);
+}
+.skip-link:focus { top: 12px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+.history-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    align-items: center;
+    gap: 22px;
+    padding: 0 15px;
+}
+.history-content img {
+    display: block;
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+}
+.history-content p { padding: 0; }
 
 /* About page */
 .hero {
@@ -185,32 +248,6 @@ footer .socialmedia img {
 }
 
 /* Contact page */
-.contact-page header {
-    min-height: 108px;
-    margin-top: 10px;
-    border: 1px solid var(--border-dark);
-    background: var(--contact-lavender);
-}
-
-.contact-page header > img {
-    width: 90px;
-    height: 80px;
-    object-fit: contain;
-}
-
-.contact-page header nav a {
-    padding: 5px 20px;
-    border: 1px solid var(--border-dark);
-    background: var(--white);
-    font-size: 0.9rem;
-    text-align: center;
-}
-
-.contact-page header nav a:hover {
-    background: var(--primary);
-    color: var(--white);
-}
-
 .contact-company {
     padding: 8px 10px 12px;
     text-align: center;
@@ -350,7 +387,7 @@ footer .socialmedia img {
 }
 
 .contact-form button:hover {
-    background: var(--contact-lavender);
+    background: var(--surface-hover);
 }
 
 .employee-section {
@@ -386,18 +423,6 @@ footer .socialmedia img {
     font-size: 0.8rem;
 }
 
-.contact-page footer {
-    min-height: 52px;
-    margin-top: 5px;
-    padding: 8px 15px;
-    border: 1px solid var(--border-dark);
-    background: var(--contact-lavender);
-}
-
-.contact-page footer .socialmedia img {
-    width: 28px;
-    height: 28px;
-}
 
 /* Home and Trips shared hero layout */
 .home-hero,
@@ -713,6 +738,10 @@ footer .socialmedia img {
         grid-template-columns: repeat(3, 1fr);
     }
 
+    .history-content { grid-template-columns: 1fr 1.2fr; }
+
+    .history-content { grid-template-columns: 1fr 1.2fr; }
+
     .home-grid,
     .trip-list {
         grid-template-columns: repeat(2, 1fr);
@@ -763,6 +792,12 @@ footer .socialmedia img {
     .hero-image {
         height: 480px;
     }
+
+    .history-content { grid-template-columns: 1fr; }
+    .history-content img { max-height: 200px; }
+
+    .history-content { grid-template-columns: 1fr; }
+    .history-content img { max-height: 200px; }
 
     .hero h1 {
         font-size: 1.5rem;
@@ -868,3 +903,9 @@ footer .socialmedia img {
         font-size: 0.8rem;
     }
 }
+
+input, textarea, button { font: inherit; }
+img { max-width: 100%; }
+
+input, textarea, button { font: inherit; }
+img { max-width: 100%; }

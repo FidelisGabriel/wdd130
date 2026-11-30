@@ -16,12 +16,14 @@
 </head>
 
 <body class="home-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- HEADER -->
     <header>
         <img src="images/rafting-logo.png" alt="Rapid River Rafting Logo">
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="trips.html">Trips</a>
@@ -29,7 +31,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <!-- HERO SECTION -->
         <section class="home-hero">
@@ -156,12 +158,12 @@
 
                 <p>
                     Subscribe to receive rafting news, adventure updates,
-                    special announcements, and exciting offers.
+                    special announcements, and exciting offers. This demo form opens your email application.
                 </p>
 
             </div>
 
-            <form class="home-newsletter-form" action="#" method="get">
+            <form class="home-newsletter-form" action="mailto:info@whitewater.com" method="post" enctype="text/plain">
 
                 <div class="newsletter-field">
 
@@ -196,7 +198,7 @@
             &copy; 2026 | White Water Rafting Company | Fidelis Gabriel Aiyejina
         </p>
 
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media links">
 
             <a href="https://facebook.com">
                 <img src="images/facebook.svg" alt="Facebook">

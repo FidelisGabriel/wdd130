@@ -13,12 +13,14 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- HEADER -->
     <header>
         <img src="images/rafting-logo.png" alt="Rapid River Rafting Logo">
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="trips.html">Trips</a>
@@ -26,14 +28,14 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <!-- HERO SECTION -->
         <div class="hero">
 
             <img class="hero-image" src="images/rafting-hero.jpg" alt="People enjoying white water rafting">
 
-            <h1>Rapids! Make Memories!</h1>
+            <h1>About White Water Rafting Company</h1>
 
             <article>
                 <p>
@@ -55,16 +57,18 @@
 
             <h2>History</h2>
 
-            <p>
-                Rapid River Rafting was established in 2015 by a group of
-                passionate adventurers who wanted to share their love for
-                the river with others. What started as a small adventure
-                company has grown into a trusted rafting destination.
-                Over the years, we have welcomed many visitors and helped
-                them discover the excitement of river adventures.
-                Our commitment to safety, teamwork, and customer satisfaction
-                continues to guide everything we do.
-            </p>
+            <div class="history-content">
+                <img src="images/rafting-history.jpg" alt="Rafting team preparing equipment beside the river">
+                <p>
+                    Rapid River Rafting began in 2015 when a group of river enthusiasts
+                    set out to share their love of outdoor adventure. From our first guided
+                    trips, we have focused on helping guests enjoy the river while learning
+                    the importance of teamwork, preparation, and responsible adventure.
+                    Today, our guides welcome first-time rafters and experienced adventurers
+                    alike. Our commitment to guest care, safety, and memorable river
+                    experiences continues to shape every trip we offer.
+                </p>
+            </div>
 
         </section>
 
@@ -111,7 +115,7 @@
 
         <p>&copy; 2026 | White Water Rafting Company | Fidelis Gabriel Aiyejina</p>
 
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media links">
 
             <a href="https://facebook.com">
                 <img src="images/facebook.svg" alt="Facebook">

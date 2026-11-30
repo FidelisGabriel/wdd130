@@ -15,13 +15,15 @@
 </head>
 
 <body class="contact-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- HEADER -->
     <header>
 
         <img src="images/rafting-logo.png" alt="White Water Rafting Company Logo">
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="trips.html">Trips</a>
@@ -30,7 +32,7 @@
 
     </header>
 
-    <main>
+    <main id="main-content">
 
         <!-- COMPANY INFORMATION -->
         <section class="contact-company">
@@ -64,14 +66,14 @@
             <!-- CONTACT FORM -->
             <div class="contact-form-container">
 
-                <form class="contact-form" action="#" method="get">
+                <form class="contact-form" action="mailto:info@whitewater.com" method="post" enctype="text/plain">
 
                     <!-- NAME -->
                     <div class="form-row">
 
                         <label for="fullname">Name</label>
 
-                        <input type="text" id="fullname" name="fullname" placeholder="Placeholder" required>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
 
                     </div>
 
@@ -80,7 +82,7 @@
 
                         <label for="email">Email</label>
 
-                        <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
 
                     </div>
 
@@ -115,7 +117,7 @@
 
                         <label for="message">Message</label>
 
-                        <textarea id="message" name="message" rows="4" placeholder="Type here..." required></textarea>
+                        <textarea id="message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
 
                     </div>
 
@@ -195,7 +197,7 @@
             Fidelis Gabriel Aiyejina
         </p>
 
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media links">
 
             <a href="https://facebook.com">
                 <img src="images/facebook.svg" alt="Facebook">
